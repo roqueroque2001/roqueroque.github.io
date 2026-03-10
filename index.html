@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Joanna Mae</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #2b1055, #7597de);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 80px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h1, h2 {
+        font-weight: 600;
+    }
+
+    img {
+        max-width: 280px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        margin: 20px;
+    }
+
+    .intro h1 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+    }
+
+    .story p, .final p {
+        font-size: 1.1em;
+        line-height: 1.7;
+    }
+
+    .likes ul {
+        list-style: none;
+        padding: 0;
+        font-size: 1.2em;
+    }
+
+    .likes li {
+        margin: 12px 0;
+    }
+
+    /* Magical name animation */
+    .magic-name {
+        font-size: 3em;
+        font-weight: bold;
+        color: #ffd6ff;
+        text-shadow: 0 0 10px #ff9df7, 0 0 20px #ff6be4;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff9df7; }
+        to { text-shadow: 0 0 30px #ffffff; }
+    }
+
+    /* Floating sparkles */
+    .sparkle {
+        position: fixed;
+        width: 6px;
+        height: 6px;
+        background: white;
+        border-radius: 50%;
+        opacity: 0.7;
+        animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+        from { transform: translateY(100vh); }
+        to { transform: translateY(-10vh); }
+    }
+
+    audio {
+        margin-top: 20px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Sparkles -->
+<script>
+    for (let i = 0; i < 30; i++) {
+        let s = document.createElement("div");
+        s.className = "sparkle";
+        s.style.left = Math.random() * 100 + "vw";
+        s.style.animationDuration = (4 + Math.random() * 6) + "s";
+        document.body.appendChild(s);
+    }
+</script>
+
+<!-- 1. Intro -->
+<section class="intro">
+    <h1>Hello Joanna Mae 💖</h1>
+    <p>
+        I’m so happy you’re here.  
+        Every part of this story reminds me of how special it is to know you.
+    </p>
+    <img src="joanna.jpg" alt="Joanna Mae">
+</section>
+
+<!-- 2. Story -->
+<section class="story">
+    <h2>Our Little Story</h2>
+    <p>
+        Joanna Mae,<br><br>
+        We may have only met online, but talking to you has been something I really enjoy.<br>
+        You seem like someone who makes people feel comfortable and happy.<br>
+        Getting to know you has been one of the nicest things that happened to me.<br><br>
+        I’m really glad we met in that game…
+    </p>
+    <img src="character.png" alt="Favorite Character">
+</section>
+
+<!-- 3. Why I Like You -->
+<section class="likes">
+    <h2>Why I Like You</h2>
+    <ul>
+        <li>🌸 Your beautiful smile</li>
+        <li>💗 How kind and thoughtful you are</li>
+        <li>✨ The way you make me laugh</li>
+    </ul>
+</section>
+
+<!-- 4. Song Section -->
+<section class="song">
+    <h2>Evergreen 💿</h2>
+    <p>
+        This song reminds me of you.
+    </p>
+
+    <!-- Option A: If you have the MP3 file -->
+    <!-- <audio controls>
+        <source src="evergreen-westlife.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <!-- Option B: Just a note -->
+    <p><em>Song: “Evergreen” by Westlife</em></p>
+</section>
+
+<!-- 5. Magical Name -->
+<section class="magic">
+    <h2 class="magic-name">Joanna Mae</h2>
+    <p>
+        A name that feels a little magical to me ✨
+    </p>
+</section>
+
+<!-- 6. Final Message -->
+<section class="final">
+    <p>
+        Sometimes a random game brings two strangers together…<br>
+        and I'm really glad it brought me to you.<br><br>
+        Thanks for visiting my little website.<br>
+        I hope it made you smile today. 💖
+    </p>
+</section>
+
+</body>
+</html>
